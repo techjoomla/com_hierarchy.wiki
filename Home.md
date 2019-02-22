@@ -3,3 +3,9 @@ Hierarchy Management is an horizontal (Infrastructure) extension by Techjoomla t
 We have so far used it for enterprise corporate applications for organisation hierarchy management, mentor relations, corporate intranet applications etc.
 
 Hierarchy is currently supported out of the box by TJ reports for manager reporting and JLike for assignments. 
+
+# Which branch to use when ?
+
+For Submitting PRs for the bug fixes use branch release-1.1.2
+For Submitting PRs for new features, use branch release-1.2
+For use with production projects or products, use the branch Master
