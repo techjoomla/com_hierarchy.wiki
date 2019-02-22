@@ -4,7 +4,7 @@ We have so far used it for enterprise corporate applications for organisation hi
 
 Hierarchy is currently supported out of the box by TJ reports for manager reporting and JLike for assignments. 
 
-# Which branch to use when ?
+### ## # Which branch to use when ?
 
 For Submitting PRs for the bug fixes use branch release-1.1.2
 For Submitting PRs for new features, use branch release-1.2
